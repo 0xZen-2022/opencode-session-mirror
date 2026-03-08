@@ -1,0 +1,22 @@
+node_modules/
+dist/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.temp
+
+# Local session mirror output (must never be committed)
+exports/
+imports/
+manifest.json
+status.json
+
+# Local plugin wrappers / machine-specific files
+.opencode/
+.config/
+
+# Coverage / caches
+.cache/
+coverage/
+*.tsbuildinfo

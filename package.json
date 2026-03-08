@@ -1,0 +1,35 @@
+{
+  "name": "opencode-session-mirror",
+  "version": "0.1.0",
+  "description": "OpenCode plugin for mirroring, indexing, archiving, and cleaning up sessions across Desktop and TUI workflows.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "node -e \"import('node:fs/promises').then(fs => fs.rm('dist', { recursive: true, force: true }))\"",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "verify:imports": "node scripts/verify-imports.mjs"
+  },
+  "dependencies": {
+    "@opencode-ai/plugin": "1.2.21"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.9",
+    "typescript": "^5.8.2"
+  },
+  "keywords": [
+    "opencode",
+    "plugin",
+    "sessions",
+    "mirror",
+    "archive",
+    "export",
+    "tui",
+    "gui"
+  ],
+  "license": "MIT"
+}
